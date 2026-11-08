@@ -75,6 +75,10 @@ vol. 44, no. 1, pp. 207--220, Jan 2025.  # accepted.
 # for the reproduction of. to reproduce. used, to facilitate the reproduction of our work.
 # == Released code of projects
 == Open-source code & official implementation for research papers
+
+# PhD thesis [slides/phd_thesis.pdf in Chinese], defence [slides/phd_defense.pdf in Chinese], and presentation translated into [slides_bak/phd_defence.pdf English]
+# === Open-source code & official implementation
+
 - [https://github.com/eustomaqua/FairML FairML], official code to reproduce the methodology funded by the [https://doi.org/10.3030/101106768 FairML] project.
 - [https://github.com/eustomaqua/AssessBias AssessBias], official code for \"Revisiting some misconceptions and limitations in algorithmic fairness\". # \"Algorithmic fairness: Not a purely technical but socio-technical property.\"
 - [https://github.com/eustomaqua/PyFairness PyFairness], an open-source library for fairness measures and ensemble methods, for reproducing our work.
