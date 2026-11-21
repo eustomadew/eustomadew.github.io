@@ -5,6 +5,7 @@
 
 
 === Open-source contributor
+- FairGBM, [https://github.com/feedzai/fairgbm/pull/47 pull request] (subsequently merged in Nov 2026), Apr 2024
 - FairGBM, provided [https://github.com/feedzai/fairgbm/issues/45\#issuecomment-1729702512 Dockerfile solution] for non-Ubuntu environments, Sept 2023
 - AdaNet (Google’s open-source project), merged [https://github.com/tensorflow/adanet/pull/133 pull request], Oct 2019
 - OpenNE, merged [https://github.com/thunlp/OpenNE/pull/81 pull request], Aug 2019
@@ -23,7 +24,7 @@
 
 
 
-=== Invited presentations
+=== Invited talks  # presentations
 
 # - \",\" AI and research ethics session at MSCA@30@Budapest '26, Dec 2026.
 - \"Bridging explainability and fairness in ML: From measurement to deployment,\" MCAA [https://mp.weixin.qq.com/s/c0esQOYgwYOlLRnhpD7fIg China Chapter], Nov 2026. [slides/pre26_mcaa.pdf \[slides\]] # Oct 2026.
